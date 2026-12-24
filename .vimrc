@@ -1,5 +1,5 @@
 syntax enable
-//set number
+"set number
 set relativenumber
 "set cursorline
 "set showmatch
